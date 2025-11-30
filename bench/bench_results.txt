@@ -1,0 +1,39 @@
+=== SIZE 5 x 5 ===
+Sequential Time: 0.000004 seconds
+OpenMP Time: 0.004203 seconds
+Pthreads Time: 0.000437 seconds
+=== SIZE 10 x 10 ===
+Sequential Time: 0.000004 seconds
+OpenMP Time: 0.000619 seconds
+Pthreads Time: 0.000562 seconds
+=== SIZE 500 x 500 ===
+Sequential Time: 0.389318 seconds
+OpenMP Time: 0.166929 seconds
+Pthreads Time: 0.522454 seconds
+=== SIZE 2000 x 2000 ===
+Sequential Time: 111.250158 seconds
+=== SIZE 5 x 5 ===
+Sequential Time: 0.000003 seconds
+OpenMP Time: 0.003327 seconds
+Pthreads Time: 0.000343 seconds
+MPI Time: 0.000000 seconds
+=== SIZE 10 x 10 ===
+Sequential Time: 0.000005 seconds
+OpenMP Time: 0.004271 seconds
+Pthreads Time: 0.000393 seconds
+MPI Time: 0.000001 seconds
+=== SIZE 500 x 500 ===
+Sequential Time: 0.612476 seconds
+OpenMP Time: 0.271150 seconds
+Pthreads Time: 0.915029 seconds
+MPI Time: 0.309284 seconds
+=== SIZE 2000 x 2000 ===
+Sequential Time: 103.294468 seconds
+OpenMP Time: 54.471664 seconds
+Pthreads Time: 312.049667 seconds
+MPI Time: 58.007797 seconds
+=== SIZE 5000 x 5000 ===
+Sequential Time: 2384.735663 seconds
+OpenMP Time: 1514.732457 seconds
+Pthreads Time: 5789.667136 seconds
+MPI Time: 2549.702023 seconds
